@@ -3,7 +3,7 @@ kind: Deployment
 metadata:
   name: demo-web
 spec:
-  replicas: 1
+  replicas: 2
   progressDeadlineSeconds: 120
   selector:
     matchLabels:
@@ -30,7 +30,7 @@ spec:
           '
         env:
         - name: APP_VERSION
-          value: 1.0.0
+          value: 1.2.0-epifanov
         ports:
         - containerPort: 80
         readinessProbe:
